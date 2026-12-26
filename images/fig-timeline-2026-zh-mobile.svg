@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960" role="img" aria-labelledby="t5m d5m">
+  <title id="t5m">2026 年台灣東部海域多機關三軌時間軸</title>
+  <desc id="d5m">手機直版：分三條泳道對照海警局輪替、交通運輸部專項執法與科研漁業調查關鍵日期。</desc>
+  <defs>
+    <style>
+      .bg { fill: #EEF4F1; }
+      .card { fill: #FAFCFB; stroke: #0B6B6F; stroke-width: 2; }
+      .card-w { fill: #F5EAEF; stroke: #A3246B; stroke-width: 2; }
+      .title { font: 700 30px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .sub { font: 500 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .lane-t { font: 700 27px "PingFang TC", "Noto Sans TC", sans-serif; fill: #085356; }
+      .lane-w { font: 700 27px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .body { font: 500 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .track { fill: none; stroke: #0B6B6F; stroke-width: 4; stroke-dasharray: 10 8; animation: flow 7s linear infinite; }
+      .track-w { fill: none; stroke: #A3246B; stroke-width: 4; stroke-dasharray: 10 8; animation: flow 5s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .track, .track-w { animation: none !important; stroke-dashoffset: 0 !important; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="720" height="960"/>
+  <text class="title" x="36" y="54">2026 多機關三軌時間軸</text>
+  <text class="sub" x="36" y="92">不同機關分線觀察（05/28 日菲峰會）</text>
+
+  <rect class="card" x="36" y="124" width="648" height="248" rx="14"/>
+  <text class="lane-t" x="62" y="168">① 中國海警局（輪替巡查）</text>
+  <line class="track" x1="62" y1="188" x2="656" y2="188"/>
+  <text class="body" x="62" y="232">06/01　2304／2502 啟動東部巡查</text>
+  <text class="body" x="62" y="274">07/04　秀山艦輪替（AIS 大幅減少）</text>
+  <text class="body" x="62" y="316">09–10月 持續輪替公告</text>
+  <text class="body" x="62" y="354">11/12　花蓮艦駁斥 2503 艦</text>
+
+  <rect class="card-w" x="36" y="396" width="648" height="202" rx="14"/>
+  <text class="lane-w" x="62" y="440">② 交通運輸部（專項執法）</text>
+  <line class="track-w" x1="62" y1="460" x2="656" y2="460"/>
+  <text class="body" x="62" y="506">06/06–10 首次行動・呼叫 3 艘商船</text>
+  <text class="body" x="62" y="550">12/23–26 第二次行動・航港局令勿理</text>
+  <text class="sub" x="62" y="584">（含海巡06／01、東海救113）</text>
+
+  <rect class="card" x="36" y="622" width="648" height="248" rx="14"/>
+  <text class="lane-t" x="62" y="666">③ 科研與漁業調查船</text>
+  <line class="track" x1="62" y1="686" x2="656" y2="686"/>
+  <text class="body" x="62" y="730">05/07·15 同濟號（日菲峰會前已現身）</text>
+  <text class="body" x="62" y="772">06/18　　向陽紅 22 伴航調查</text>
+  <text class="body" x="62" y="814">07/17–23 藍海 201 漁業資源調查</text>
+  <text class="body" x="62" y="852">08 月　　向陽紅 03 現蹤東部海域</text>
+
+  <text class="sub" x="36" y="922">不同機關與時序並存，不宜混為單一行動</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t7 d7">
+  <title id="t7">2026 年 8 月台灣東部兩筆公開觀測分列示意</title>
+  <desc id="d7">對照 CSIS AMTI 與安捷航空路透社兩筆不同來源與舷號的 8 月觀測紀錄，說明不可直接合併為同一事件。</desc>
+  <defs>
+    <style>
+      .bg { fill: #EEF4F1; }
+      .panel { fill: #FAFCFB; stroke: #0B6B6F; stroke-width: 2; }
+      .panel-w { fill: #FAFCFB; stroke: #A3246B; stroke-width: 2; }
+      .node { fill: #E2ECE8; stroke: #0B6B6F; stroke-width: 1.5; }
+      .node-w { fill: #F5EAEF; stroke: #A3246B; stroke-width: 1.5; }
+      .title { font: 700 24px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .sub { font: 500 17px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .hdr { font: 700 20px "PingFang TC", "Noto Sans TC", sans-serif; fill: #085356; }
+      .hdr-w { font: 700 20px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .lbl { font: 700 18px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .body { font: 500 17px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .warn { font: 700 17px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .flow { fill: none; stroke: #0B6B6F; stroke-width: 3; stroke-dasharray: 8 7; animation: flow 6s linear infinite; }
+      .flow-w { fill: none; stroke: #A3246B; stroke-width: 3; stroke-dasharray: 8 7; animation: flow 5s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .flow, .flow-w { animation: none !important; stroke-dashoffset: 0 !important; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="640"/>
+  <text class="title" x="48" y="54">2026 年 8 月東部海域：兩筆公開觀測必須分列</text>
+  <text class="sub" x="48" y="84">兩筆紀錄的海警舷號與時間口徑不同，不可直接合併成單一「三船編隊」事件</text>
+
+  <!-- Left panel: CSIS / Starboard -->
+  <rect class="panel" x="48" y="122" width="510" height="414" rx="12"/>
+  <text class="hdr" x="76" y="164">紀錄 A｜CSIS AMTI／Starboard</text>
+  <text class="sub" x="76" y="194">發布：2026/08/19（AIS 追蹤）</text>
+
+  <rect class="node" x="76" y="232" width="454" height="78" rx="10"/>
+  <text class="lbl" x="100" y="266">向陽紅 03（海洋科研船）</text>
+  <text class="body" x="100" y="294">08/14 起加入相關海域調查活動</text>
+
+  <line class="flow" x1="303" y1="310" x2="303" y2="352"/>
+
+  <rect class="node" x="76" y="352" width="454" height="78" rx="10"/>
+  <text class="lbl" x="100" y="386">中國海警 1306（普陀山艦）</text>
+  <text class="body" x="100" y="414">08/04 起在相關海域巡查</text>
+
+  <text class="sub" x="76" y="492">證據性質：公開衛星 AIS 紀錄（B 智庫／學術）</text>
+
+  <!-- Divider badge -->
+  <line x1="600" y1="122" x2="600" y2="536" stroke="#A3246B" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="546" y="298" width="108" height="44" rx="22" fill="#A3246B"/>
+  <text x="562" y="326" font-family="PingFang TC, Noto Sans TC, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">不宜合併</text>
+
+  <!-- Right panel: Apex / Reuters -->
+  <rect class="panel-w" x="642" y="122" width="510" height="414" rx="12"/>
+  <text class="hdr-w" x="670" y="164">紀錄 B｜安捷航空／路透社</text>
+  <text class="sub" x="670" y="194">披露：2026/10/08（花蓮外海逾 30 浬）</text>
+
+  <rect class="node-w" x="670" y="222" width="454" height="68" rx="10"/>
+  <text class="lbl" x="694" y="252">向陽紅 03（海洋科研船）</text>
+  <text class="body" x="694" y="278">角色：地形水文調查與情蒐</text>
+
+  <line class="flow-w" x1="897" y1="290" x2="897" y2="314"/>
+
+  <rect class="node-w" x="670" y="314" width="454" height="68" rx="10"/>
+  <text class="lbl" x="694" y="344">中國海警 2502（岱山艦）</text>
+  <text class="body" x="694" y="370">角色：掩護與執法宣示（非 1306）</text>
+
+  <line class="flow-w" x1="897" y1="382" x2="897" y2="406"/>
+
+  <rect class="node-w" x="670" y="406" width="454" height="68" rx="10"/>
+  <text class="lbl" x="694" y="436">閩福鼎漁 07902（漁船）</text>
+  <text class="body" x="694" y="462">安捷與受訪官員判定具海上民兵功能</text>
+
+  <text class="warn" x="670" y="512">確切日期與原始報告未公開（C 媒體轉述）</text>
+
+  <text class="sub" x="48" y="598">查證紀律：海警 1306 與 2502 為不同船隻；未取得同時船位前，不應將兩筆觀測壓縮為同日單一事件。</text>
+</svg>

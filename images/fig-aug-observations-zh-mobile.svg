@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960" role="img" aria-labelledby="t7m d7m">
+  <title id="t7m">2026 年 8 月台灣東部兩筆公開觀測分列示意</title>
+  <desc id="d7m">手機直版：上下分列 CSIS 與安捷路透社兩筆不同來源與舷號的 8 月觀測紀錄。</desc>
+  <defs>
+    <style>
+      .bg { fill: #EEF4F1; }
+      .panel { fill: #FAFCFB; stroke: #0B6B6F; stroke-width: 2; }
+      .panel-w { fill: #FAFCFB; stroke: #A3246B; stroke-width: 2; }
+      .node { fill: #E2ECE8; stroke: #0B6B6F; stroke-width: 1.5; }
+      .node-w { fill: #F5EAEF; stroke: #A3246B; stroke-width: 1.5; }
+      .title { font: 700 30px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .sub { font: 500 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .hdr { font: 700 26px "PingFang TC", "Noto Sans TC", sans-serif; fill: #085356; }
+      .hdr-w { font: 700 26px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .lbl { font: 700 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .warn { font: 700 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .flow { fill: none; stroke: #0B6B6F; stroke-width: 4; stroke-dasharray: 8 7; animation: flow 6s linear infinite; }
+      .flow-w { fill: none; stroke: #A3246B; stroke-width: 4; stroke-dasharray: 8 7; animation: flow 5s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 90; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .flow, .flow-w { animation: none !important; stroke-dashoffset: 0 !important; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="720" height="960"/>
+  <text class="title" x="36" y="54">8 月東部兩筆觀測分列</text>
+  <text class="sub" x="36" y="92">舷號與時間口徑不同，不宜合併</text>
+
+  <rect class="panel" x="36" y="122" width="648" height="304" rx="14"/>
+  <text class="hdr" x="62" y="166">紀錄 A｜CSIS AMTI（08/19）</text>
+  <rect class="node" x="62" y="188" width="596" height="82" rx="10"/>
+  <text class="lbl" x="86" y="238">向陽紅 03（08/14 起調查）</text>
+  <line class="flow" x1="360" y1="270" x2="360" y2="304"/>
+  <rect class="node" x="62" y="304" width="596" height="82" rx="10"/>
+  <text class="lbl" x="86" y="354">海警 1306（08/04 起巡查）</text>
+
+  <rect x="260" y="440" width="200" height="44" rx="22" fill="#A3246B"/>
+  <text x="294" y="470" font-family="PingFang TC, Noto Sans TC, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">不宜合併</text>
+
+  <rect class="panel-w" x="36" y="498" width="648" height="394" rx="14"/>
+  <text class="hdr-w" x="62" y="542">紀錄 B｜安捷／路透社（10/08）</text>
+  <rect class="node-w" x="62" y="564" width="596" height="74" rx="10"/>
+  <text class="lbl" x="86" y="610">向陽紅 03（科研與地形情蒐）</text>
+  <line class="flow-w" x1="360" y1="638" x2="360" y2="664"/>
+  <rect class="node-w" x="62" y="664" width="596" height="74" rx="10"/>
+  <text class="lbl" x="86" y="710">海警 2502（掩護，非 1306）</text>
+  <line class="flow-w" x1="360" y1="738" x2="360" y2="764"/>
+  <rect class="node-w" x="62" y="764" width="596" height="74" rx="10"/>
+  <text class="lbl" x="86" y="810">閩福鼎漁 07902（疑民兵船）</text>
+  <text class="warn" x="62" y="874">花蓮外海逾 30 浬（確切日未公開）</text>
+
+  <text class="sub" x="36" y="936">未有同時船位前，不應壓縮為單一事件</text>
+</svg>

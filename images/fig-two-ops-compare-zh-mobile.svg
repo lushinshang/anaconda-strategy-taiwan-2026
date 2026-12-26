@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960" role="img" aria-labelledby="t6m d6m">
+  <title id="t6m">兩次「海上交通專項執法」中方公布數字比例比較</title>
+  <desc id="d6m">手機直版：嚴格按真實比例比較 6 月與 12 月的航程、點驗與粗算每日點驗。</desc>
+  <defs>
+    <style>
+      .bg { fill: #EEF4F1; }
+      .card { fill: #FAFCFB; stroke: #C7D8D4; stroke-width: 2; }
+      .title { font: 700 30px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .sub { font: 500 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .lbl { font: 700 27px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .val { font: 700 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #085356; }
+      .val-w { font: 700 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .rail { fill: #E4ECE9; }
+      .bar-j { fill: #0B6B6F; transform-origin: left center; animation: grow 1.1s ease-out forwards; }
+      .bar-d { fill: #A3246B; transform-origin: left center; animation: grow 1.25s ease-out forwards; }
+      .flow-t { fill: none; stroke: #0B6B6F; stroke-width: 3; stroke-dasharray: 9 7; animation: flow 7s linear infinite; }
+      @keyframes grow { from { transform: scaleX(0.3); opacity: 0.45; } to { transform: scaleX(1); opacity: 1; } }
+      @keyframes flow { from { stroke-dashoffset: 90; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .bar-j, .bar-d, .flow-t { animation: none !important; transform: none !important; stroke-dashoffset: 0 !important; opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="720" height="960"/>
+  <text class="title" x="36" y="54">兩次專項執法比例比較</text>
+  <text class="sub" x="36" y="92">中方單方數字（點驗≠登檢）</text>
+
+  <rect x="36" y="114" width="24" height="20" rx="4" fill="#0B6B6F"/>
+  <text class="sub" x="70" y="133">06/06–10（5天）</text>
+  <rect x="348" y="114" width="24" height="20" rx="4" fill="#A3246B"/>
+  <text class="sub" x="382" y="133">12/23–26（4天）</text>
+
+  <!-- Card 1 -->
+  <rect class="card" x="36" y="160" width="648" height="218" rx="14"/>
+  <text class="lbl" x="62" y="206">總航程（海里）</text>
+  <rect class="rail" x="62" y="224" width="500" height="32" rx="6"/>
+  <rect class="bar-j" x="62" y="224" width="429" height="32" rx="6"/>
+  <text class="val" x="62" y="286">6月：1,030 海里</text>
+  <rect class="rail" x="62" y="300" width="500" height="32" rx="6"/>
+  <rect class="bar-d" x="62" y="300" width="448" height="32" rx="6"/>
+  <text class="val-w" x="62" y="362">12月：1,075 海里（+4.4%）</text>
+
+  <line class="flow-t" x1="36" y1="398" x2="684" y2="398"/>
+
+  <!-- Card 2 -->
+  <rect class="card" x="36" y="418" width="648" height="218" rx="14"/>
+  <text class="lbl" x="62" y="464">宣稱點驗（艘次）</text>
+  <rect class="rail" x="62" y="482" width="500" height="32" rx="6"/>
+  <rect class="bar-j" x="62" y="482" width="396" height="32" rx="6"/>
+  <text class="val" x="62" y="544">6月：198 艘次</text>
+  <rect class="rail" x="62" y="558" width="500" height="32" rx="6"/>
+  <rect class="bar-d" x="62" y="558" width="410" height="32" rx="6"/>
+  <text class="val-w" x="62" y="620">12月：205 艘次（+3.5%）</text>
+
+  <line class="flow-t" x1="36" y1="656" x2="684" y2="656"/>
+
+  <!-- Card 3 -->
+  <rect class="card" x="36" y="676" width="648" height="218" rx="14"/>
+  <text class="lbl" x="62" y="722">粗算每日點驗（艘次／日）</text>
+  <rect class="rail" x="62" y="740" width="500" height="32" rx="6"/>
+  <rect class="bar-j" x="62" y="740" width="330" height="32" rx="6"/>
+  <text class="val" x="62" y="802">6月：39.6／日</text>
+  <rect class="rail" x="62" y="816" width="500" height="32" rx="6"/>
+  <rect class="bar-d" x="62" y="816" width="427" height="32" rx="6"/>
+  <text class="val-w" x="62" y="878">12月：51.25／日（+29.4%）</text>
+
+  <text class="sub" x="36" y="936">未揭露逐船名單，且 12 月含台灣淺灘</text>
+</svg>

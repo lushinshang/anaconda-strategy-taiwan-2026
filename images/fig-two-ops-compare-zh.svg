@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t6 d6">
+  <title id="t6">兩次「海上交通專項執法」中方公布數字比例比較</title>
+  <desc id="d6">嚴格按真實數字比例比較 2026 年 6 月與 12 月兩次專項執法的總航程、點驗艘次與粗算每日點驗。</desc>
+  <defs>
+    <style>
+      .bg { fill: #EEF4F1; }
+      .panel { fill: #FAFCFB; stroke: #C7D8D4; stroke-width: 1.5; }
+      .title { font: 700 24px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .sub { font: 500 17px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .lbl { font: 700 19px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .val { font: 700 18px "PingFang TC", "Noto Sans TC", sans-serif; fill: #085356; }
+      .val-w { font: 700 18px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .bar-j { fill: #0B6B6F; transform-origin: left center; animation: grow 1.1s ease-out forwards; }
+      .bar-d { fill: #A3246B; transform-origin: left center; animation: grow 1.25s ease-out forwards; }
+      .rail { fill: #E4ECE9; }
+      .flow-t { fill: none; stroke: #0B6B6F; stroke-width: 2; stroke-dasharray: 8 7; animation: flow 7s linear infinite; }
+      @keyframes grow { from { transform: scaleX(0.3); opacity: 0.45; } to { transform: scaleX(1); opacity: 1; } }
+      @keyframes flow { from { stroke-dashoffset: 90; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .bar-j, .bar-d, .flow-t { animation: none !important; transform: none !important; stroke-dashoffset: 0 !important; opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="640"/>
+  <text class="title" x="48" y="54">兩次「海上交通專項執法」中方公布數字比例比較</text>
+  <text class="sub" x="48" y="84">依中國交通運輸部／新華社公開數字繪製（單方說法）；點驗不等於登船檢查</text>
+
+  <!-- Legend -->
+  <rect x="48" y="106" width="22" height="16" rx="4" fill="#0B6B6F"/>
+  <text class="sub" x="80" y="121">第一次：2026/06/06–10（5 天・含掃測 1,025 海里）</text>
+  <rect x="590" y="106" width="22" height="16" rx="4" fill="#A3246B"/>
+  <text class="sub" x="622" y="121">第二次：2026/12/23–26（4 天・含台灣淺灘演練）</text>
+
+  <rect class="panel" x="48" y="142" width="1104" height="414" rx="12"/>
+
+  <!-- Row 1: Total Distance (max 1200 nm, rail width 420px at x=360) -->
+  <text class="lbl" x="76" y="218">總航程（海里）</text>
+  <text class="sub" x="76" y="246">比例尺上限 1,200</text>
+  <rect class="rail" x="360" y="182" width="420" height="32" rx="6"/>
+  <rect class="bar-j" x="360" y="182" width="360" height="32" rx="6"/>
+  <text class="val" x="796" y="205">1,030 海里</text>
+  <rect class="rail" x="360" y="224" width="420" height="32" rx="6"/>
+  <rect class="bar-d" x="360" y="224" width="376" height="32" rx="6"/>
+  <text class="val-w" x="796" y="247">1,075 海里（+4.4%）</text>
+
+  <line class="flow-t" x1="76" y1="286" x2="1124" y2="286"/>
+
+  <!-- Row 2: Vessels Checked (max 250, rail width 420px at x=360) -->
+  <text class="lbl" x="76" y="346">宣稱點驗（艘次）</text>
+  <text class="sub" x="76" y="374">比例尺上限 250</text>
+  <rect class="rail" x="360" y="310" width="420" height="32" rx="6"/>
+  <rect class="bar-j" x="360" y="310" width="333" height="32" rx="6"/>
+  <text class="val" x="796" y="333">198 艘次</text>
+  <rect class="rail" x="360" y="352" width="420" height="32" rx="6"/>
+  <rect class="bar-d" x="360" y="352" width="344" height="32" rx="6"/>
+  <text class="val-w" x="796" y="375">205 艘次（+3.5%）</text>
+
+  <line class="flow-t" x1="76" y1="414" x2="1124" y2="414"/>
+
+  <!-- Row 3: Daily Average (max 60, rail width 420px at x=360) -->
+  <text class="lbl" x="76" y="476">粗算每日點驗</text>
+  <text class="sub" x="76" y="504">依曆日除以天數</text>
+  <rect class="rail" x="360" y="440" width="420" height="32" rx="6"/>
+  <rect class="bar-j" x="360" y="440" width="277" height="32" rx="6"/>
+  <text class="val" x="796" y="463">39.6 艘次／日</text>
+  <rect class="rail" x="360" y="482" width="420" height="32" rx="6"/>
+  <rect class="bar-d" x="360" y="482" width="359" height="32" rx="6"/>
+  <text class="val-w" x="796" y="505">51.25 艘次／日（+29.4%）</text>
+
+  <text class="sub" x="48" y="598">限制提醒：中方未公布逐船名單、商船回覆率與點驗定義；每日平均未校正出航時數，且 12 月範圍含台灣西南側台灣淺灘。</text>
+</svg>
