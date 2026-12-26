@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960" role="img" aria-labelledby="t1m d1m">
+  <title id="t1m">中國海警航跡觀察窗位移示意（非實測軌跡）</title>
+  <desc id="d1m">手機直版：上下對比前期 182 天與後期 201 天的觀察視窗，示意海警與公務船活動範圍從中國沿海擴展至巴士海峽與台灣東部海域。</desc>
+  <defs>
+    <style>
+      .bg { fill: #EEF4F1; }
+      .panel { fill: #FAFCFB; stroke: #C7D8D4; stroke-width: 2; }
+      .grid { stroke: #DDE8E5; stroke-width: 1; }
+      .land { fill: #D9E5E1; stroke: #8AA4A0; stroke-width: 1.5; }
+      .island { fill: #C8DBD6; stroke: #40595C; stroke-width: 1.8; }
+      .title { font: 700 30px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .sub { font: 500 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .lbl { font: 700 26px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .note { font: 600 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #085356; }
+      .warn { font: 700 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .track-old { fill: none; stroke: #0B6B6F; stroke-width: 4; stroke-dasharray: 10 8; animation: flow 9s linear infinite; }
+      .track-new { fill: none; stroke: #A3246B; stroke-width: 4.5; stroke-dasharray: 12 8; animation: flow 6s linear infinite; }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.8s ease-in-out infinite; }
+      @keyframes flow { from { stroke-dashoffset: 140; } to { stroke-dashoffset: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; transform: scale(1); } 50% { opacity: 1; transform: scale(1.22); } }
+      @media (prefers-reduced-motion: reduce) {
+        .track-old, .track-new, .pulse { animation: none !important; stroke-dashoffset: 0 !important; opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="720" height="960"/>
+  <text class="title" x="36" y="54">海警航跡觀察窗位移（示意）</text>
+  <text class="sub" x="36" y="92">兩段視窗不等長（182 天 vs. 201 天）</text>
+
+  <!-- Top panel -->
+  <rect class="panel" x="36" y="118" width="648" height="352" rx="14"/>
+  <line class="grid" x1="36" y1="260" x2="684" y2="260"/>
+  <line class="grid" x1="36" y1="360" x2="684" y2="360"/>
+  <text class="lbl" x="58" y="160">前期：2025/12–2026/05</text>
+  <text class="note" x="530" y="160">182 天</text>
+  <path class="land" d="M 52 192 L 195 192 C 208 242 185 300 162 348 C 142 388 100 410 52 420 Z"/>
+  <path class="island" d="M 380 228 C 402 220 422 246 414 288 C 408 326 388 352 372 344 C 356 336 355 298 364 264 Z"/>
+  <text class="sub" x="334" y="382">台灣本島</text>
+  <path class="track-old" d="M 228 198 C 266 250 242 325 202 405"/>
+  <path class="track-old" d="M 220 218 C 320 228 430 212 560 226"/>
+  <circle class="pulse" cx="535" cy="224" r="9" fill="#0B6B6F"/>
+  <text class="note" x="58" y="446">集中中國沿海與海峽西側</text>
+
+  <!-- Bottom panel -->
+  <rect class="panel" x="36" y="494" width="648" height="366" rx="14"/>
+  <line class="grid" x1="36" y1="640" x2="684" y2="640"/>
+  <line class="grid" x1="36" y1="740" x2="684" y2="740"/>
+  <text class="lbl" x="58" y="536">後期：2026/06–2026/12</text>
+  <text class="warn" x="530" y="536">201 天</text>
+  <path class="land" d="M 52 568 L 195 568 C 208 618 185 676 162 724 C 142 764 100 786 52 796 Z"/>
+  <path class="island" d="M 380 608 C 402 600 422 626 414 668 C 408 706 388 732 372 724 C 356 716 355 678 364 644 Z"/>
+  <text class="sub" x="334" y="762">台灣本島</text>
+  <path class="track-old" d="M 228 574 C 266 626 242 701 202 781"/>
+  <path class="track-new" d="M 262 590 C 292 688 298 784 390 800 C 482 812 565 748 565 656 C 565 604 528 578 480 572"/>
+  <path class="track-new" d="M 305 618 C 325 708 330 804 425 814 C 520 822 605 742 605 642"/>
+  <circle class="pulse" cx="562" cy="672" r="10" fill="#A3246B"/>
+  <text class="warn" x="556" y="608">東部延伸</text>
+  <text class="note" x="58" y="838">延伸至巴士海峽與東部（未閉合）</text>
+
+  <text class="sub" x="36" y="904">示意圖，非實測軌跡；單看疊加圖無法</text>
+  <text class="sub" x="36" y="938">區分過境、避風或 AIS 欺騙。</text>
+</svg>

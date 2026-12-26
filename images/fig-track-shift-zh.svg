@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t1 d1">
+  <title id="t1">中國海警航跡觀察窗位移示意（非實測軌跡）</title>
+  <desc id="d1">對比前期 182 天與後期 201 天的觀察視窗，示意海警與公務船活動範圍從中國沿海擴展至巴士海峽與台灣東部海域。</desc>
+  <defs>
+    <style>
+      .bg { fill: #EEF4F1; }
+      .panel { fill: #FAFCFB; stroke: #C7D8D4; stroke-width: 1.5; }
+      .grid { stroke: #DDE8E5; stroke-width: 1; }
+      .land { fill: #D9E5E1; stroke: #8AA4A0; stroke-width: 1.2; }
+      .island { fill: #C8DBD6; stroke: #40595C; stroke-width: 1.5; }
+      .title { font: 700 24px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .sub { font: 500 17px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .lbl { font: 700 18px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .note { font: 500 17px "PingFang TC", "Noto Sans TC", sans-serif; fill: #085356; }
+      .warn { font: 700 17px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .track-old { fill: none; stroke: #0B6B6F; stroke-width: 3; stroke-dasharray: 8 7; opacity: 0.85; animation: flow 9s linear infinite; }
+      .track-new { fill: none; stroke: #A3246B; stroke-width: 3.5; stroke-dasharray: 10 7; animation: flow 6s linear infinite; }
+      .track-draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.4s ease-out forwards; }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.8s ease-in-out infinite; }
+      @keyframes flow { from { stroke-dashoffset: 120; } to { stroke-dashoffset: 0; } }
+      @keyframes draw { from { stroke-dashoffset: 1; opacity: 0.4; } to { stroke-dashoffset: 0; opacity: 1; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; transform: scale(1); } 50% { opacity: 1; transform: scale(1.22); } }
+      @media (prefers-reduced-motion: reduce) {
+        .track-old, .track-new, .track-draw, .pulse { animation: none !important; stroke-dashoffset: 0 !important; opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="640"/>
+  <text class="title" x="48" y="54">海警與公務船航跡觀察窗位移（示意，非實測軌跡）</text>
+  <text class="sub" x="48" y="84">《經濟學人》引用 Starboard 資料之兩段視窗不等長，比較總密度前需留意天數差（182 天 vs. 201 天，+10.4%）</text>
+
+  <!-- Left panel -->
+  <rect class="panel" x="48" y="108" width="532" height="444" rx="12"/>
+  <line class="grid" x1="48" y1="220" x2="580" y2="220"/>
+  <line class="grid" x1="48" y1="340" x2="580" y2="340"/>
+  <line class="grid" x1="48" y1="460" x2="580" y2="460"/>
+  <line class="grid" x1="220" y1="168" x2="220" y2="552"/>
+  <line class="grid" x1="400" y1="168" x2="400" y2="552"/>
+  <text class="lbl" x="72" y="148">前期：2025/12/01–2026/05/31</text>
+  <text class="note" x="438" y="148">共 182 天</text>
+  <!-- China coast abstract -->
+  <path class="land" d="M 60 190 L 185 190 C 195 250 175 305 160 360 C 145 415 110 465 60 510 Z"/>
+  <text class="sub" x="78" y="340">中國沿海</text>
+  <!-- Taiwan abstract -->
+  <path class="island" d="M 325 275 C 345 268 362 292 356 335 C 350 378 332 408 318 400 C 304 392 302 352 310 315 C 314 294 317 280 325 275 Z"/>
+  <text class="sub" x="304" y="432">台灣本島</text>
+  <!-- Coastal tracks -->
+  <path class="track-old" d="M 210 205 C 245 260 220 350 185 455"/>
+  <path class="track-old" d="M 235 205 C 275 275 255 365 215 470"/>
+  <path class="track-old" d="M 205 225 C 285 245 365 235 470 250"/>
+  <circle class="pulse" cx="445" cy="248" r="7" fill="#0B6B6F"/>
+  <text class="note" x="72" y="528">主要分布：中國沿海與海峽西側</text>
+
+  <!-- Right panel -->
+  <rect class="panel" x="620" y="108" width="532" height="444" rx="12"/>
+  <line class="grid" x1="620" y1="220" x2="1152" y2="220"/>
+  <line class="grid" x1="620" y1="340" x2="1152" y2="340"/>
+  <line class="grid" x1="620" y1="460" x2="1152" y2="460"/>
+  <line class="grid" x1="792" y1="168" x2="792" y2="552"/>
+  <line class="grid" x1="972" y1="168" x2="972" y2="552"/>
+  <text class="lbl" x="644" y="148">後期：2026/06/01–2026/12/18</text>
+  <text class="warn" x="1010" y="148">共 201 天</text>
+  <!-- China coast abstract -->
+  <path class="land" d="M 632 190 L 757 190 C 767 250 747 305 732 360 C 717 415 682 465 632 510 Z"/>
+  <text class="sub" x="650" y="340">中國沿海</text>
+  <!-- Taiwan abstract -->
+  <path class="island" d="M 897 275 C 917 268 934 292 928 335 C 922 378 904 408 890 400 C 876 392 874 352 882 315 C 886 294 889 280 897 275 Z"/>
+  <text class="sub" x="876" y="432">台灣本島</text>
+  <!-- Expanded eastern tracks (unclosed) -->
+  <path class="track-old" d="M 782 205 C 817 260 792 350 757 455"/>
+  <path class="track-new" d="M 812 220 C 835 320 825 430 895 455 C 965 480 1030 415 1035 315 C 1038 255 1015 225 975 215"/>
+  <path class="track-new" d="M 845 250 C 858 345 848 455 925 478 C 995 496 1068 422 1068 300"/>
+  <circle class="pulse" cx="1028" cy="335" r="8" fill="#A3246B"/>
+  <text class="warn" x="1032" y="238">東部海域延伸</text>
+  <text class="note" x="644" y="528">延伸範圍：巴士海峽至東部海域（未閉合封鎖）</text>
+
+  <text class="sub" x="48" y="598">資料限制：疊加軌跡無法單獨區分單次過境、避風航行、執法停留或 AIS 關閉／欺騙。比較時應對照每日平均船次與官方公告。</text>
+</svg>

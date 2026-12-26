@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960" role="img" aria-labelledby="t4m d4m">
+  <title id="t4m">海上灰色地帶事件對台灣政軍企的風險傳導纜繩</title>
+  <desc id="d4m">手機直版：單一主幹往下傳導至航運、保險、能源、供應鏈與決策觸發門檻。</desc>
+  <defs>
+    <style>
+      .bg { fill: #EEF4F1; }
+      .root { fill: #0B6B6F; }
+      .root-t { font: 700 28px "PingFang TC", "Noto Sans TC", sans-serif; fill: #FFFFFF; }
+      .card { fill: #FAFCFB; stroke: #0B6B6F; stroke-width: 2; }
+      .trig { fill: #F5EAEF; stroke: #A3246B; stroke-width: 2; }
+      .title { font: 700 30px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .sub { font: 500 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .lbl { font: 700 26px "PingFang TC", "Noto Sans TC", sans-serif; fill: #085356; }
+      .warn { font: 700 26px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .body { font: 500 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .cable { fill: none; stroke: #0B6B6F; stroke-width: 5; stroke-dasharray: 10 8; animation: flow 6s linear infinite; }
+      .cable-w { fill: none; stroke: #A3246B; stroke-width: 5; stroke-dasharray: 10 8; animation: flow 5s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .cable, .cable-w { animation: none !important; stroke-dashoffset: 0 !important; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="720" height="960"/>
+  <text class="title" x="36" y="54">風險傳導纜繩</text>
+  <text class="sub" x="36" y="92">海上執法常態化 → 企業決策</text>
+
+  <rect class="root" x="36" y="122" width="648" height="88" rx="14"/>
+  <text class="root-t" x="150" y="176">東部海域執法常態化</text>
+
+  <line class="cable" x1="360" y1="210" x2="360" y2="242"/>
+
+  <rect class="card" x="36" y="242" width="648" height="106" rx="12"/>
+  <text class="lbl" x="62" y="284">① 航運與改道</text>
+  <text class="body" x="62" y="324">船期延誤、繞航油耗與港口調度</text>
+
+  <line class="cable" x1="360" y1="348" x2="360" y2="376"/>
+
+  <rect class="card" x="36" y="376" width="648" height="106" rx="12"/>
+  <text class="lbl" x="62" y="418">② 保險費率與條款</text>
+  <text class="body" x="62" y="458">戰爭險加費、除外條款與理賠認定</text>
+
+  <line class="cable" x1="360" y1="482" x2="360" y2="510"/>
+
+  <rect class="card" x="36" y="510" width="648" height="106" rx="12"/>
+  <text class="lbl" x="62" y="552">③ 能源與港口韌性</text>
+  <text class="body" x="62" y="592">LNG／燃煤存量與跨港備援</text>
+
+  <line class="cable" x1="360" y1="616" x2="360" y2="644"/>
+
+  <rect class="card" x="36" y="644" width="648" height="106" rx="12"/>
+  <text class="lbl" x="62" y="686">④ 供應鏈與法遵</text>
+  <text class="body" x="62" y="726">廣播應答紀錄與不可抗力條款</text>
+
+  <line class="cable-w" x1="360" y1="750" x2="360" y2="782"/>
+
+  <rect class="trig" x="36" y="782" width="648" height="136" rx="12"/>
+  <text class="warn" x="62" y="824">▲ 決策觸發門檻（任一即升級 BCP）</text>
+  <text class="body" x="62" y="864">外籍商船遭登檢・主要航商宣布繞道</text>
+  <text class="body" x="62" y="898">再保圈加費・官方發布航行警告</text>
+</svg>

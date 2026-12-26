@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960" role="img" aria-labelledby="t2m d2m">
+  <title id="t2m">管轄權四階門檻：從「船在場」到「封鎖」的距離</title>
+  <desc id="d2m">手機直版：由上而下四階卡片，區分船隻在場、宣稱執法、實際登檢與商船配合。</desc>
+  <defs>
+    <style>
+      .bg { fill: #EEF4F1; }
+      .card { fill: #FAFCFB; stroke: #0B6B6F; stroke-width: 2; }
+      .card-un { fill: #F5EAEF; stroke: #A3246B; stroke-width: 2; stroke-dasharray: 8 6; }
+      .title { font: 700 30px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .sub { font: 500 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .step { font: 700 28px "PingFang TC", "Noto Sans TC", sans-serif; fill: #085356; }
+      .step-w { font: 700 28px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .body { font: 500 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .tag-ok { fill: #0B6B6F; }
+      .tag-w { fill: #A3246B; }
+      .tag-t { font: 700 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #FFFFFF; }
+      .flow-line { fill: none; stroke: #0B6B6F; stroke-width: 5; stroke-dasharray: 10 8; animation: flow 5s linear infinite; }
+      .unconfirmed { fill: none; stroke: #A3246B; stroke-width: 4; stroke-dasharray: 7 8; }
+      @keyframes flow { from { stroke-dashoffset: 80; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-line { animation: none !important; stroke-dashoffset: 0 !important; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="720" height="960"/>
+  <text class="title" x="36" y="54">管轄權四階門檻</text>
+  <text class="sub" x="36" y="92">把「船在場」與「封鎖」分開看</text>
+
+  <rect class="card" x="36" y="122" width="648" height="156" rx="14"/>
+  <rect class="tag-ok" x="478" y="142" width="182" height="40" rx="8"/>
+  <text class="tag-t" x="506" y="170">公開已證實</text>
+  <text class="step" x="62" y="172">① 船隻在場</text>
+  <text class="body" x="62" y="216">海警與公務船進入東部並輪替停留</text>
+  <text class="sub" x="62" y="254">企業動作：持續追蹤航線密度</text>
+
+  <line class="flow-line" x1="360" y1="278" x2="360" y2="314"/>
+
+  <rect class="card" x="36" y="314" width="648" height="156" rx="14"/>
+  <rect class="tag-ok" x="478" y="334" width="182" height="40" rx="8"/>
+  <text class="tag-t" x="506" y="362">公開已證實</text>
+  <text class="step" x="62" y="364">② 宣稱執法</text>
+  <text class="body" x="62" y="408">公告專項執法與無線電廣播詢問</text>
+  <text class="sub" x="62" y="446">企業動作：標準應答與法務紀錄</text>
+
+  <line x1="36" y1="496" x2="684" y2="496" stroke="#A3246B" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text class="step-w" x="275" y="528">▼ 質變門檻</text>
+
+  <rect class="card-un" x="36" y="548" width="648" height="156" rx="14"/>
+  <rect class="tag-w" x="478" y="568" width="182" height="40" rx="8"/>
+  <text class="tag-t" x="506" y="596">尚未成常態</text>
+  <text class="step-w" x="62" y="598">③ 實際登檢</text>
+  <text class="body" x="62" y="642">強制停船、攔截或登臨外籍商船</text>
+  <text class="sub" x="62" y="680">企業動作：啟動保險通知與改道</text>
+
+  <line class="unconfirmed" x1="360" y1="704" x2="360" y2="740"/>
+
+  <rect class="card-un" x="36" y="740" width="648" height="156" rx="14"/>
+  <rect class="tag-w" x="478" y="760" width="182" height="40" rx="8"/>
+  <text class="tag-t" x="506" y="788">尚未獲證實</text>
+  <text class="step-w" x="62" y="790">④ 商船配合</text>
+  <text class="body" x="62" y="834">普遍聽從指令、保費跳升與改線</text>
+  <text class="sub" x="62" y="872">系統影響：形成事實隔離與斷點</text>
+
+  <text class="sub" x="36" y="936">實線水流＝已確認階段；虛線＝風險門檻</text>
+</svg>

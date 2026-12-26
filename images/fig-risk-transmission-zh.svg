@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t4 d4">
+  <title id="t4">海上灰色地帶事件對台灣政軍企的風險傳導纜繩</title>
+  <desc id="d4">說明東部海域執法常態化如何透過航運改道、保險費率、能源與港口韌性、供應鏈與法遵四條纜繩傳導至企業決策。</desc>
+  <defs>
+    <style>
+      .bg { fill: #EEF4F1; }
+      .root { fill: #0B6B6F; }
+      .root-t { font: 700 22px "PingFang TC", "Noto Sans TC", sans-serif; fill: #FFFFFF; }
+      .root-s { font: 500 17px "PingFang TC", "Noto Sans TC", sans-serif; fill: #DDECEB; }
+      .card { fill: #FAFCFB; stroke: #0B6B6F; stroke-width: 1.8; }
+      .trig { fill: #F5EAEF; stroke: #A3246B; stroke-width: 1.8; }
+      .title { font: 700 24px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .sub { font: 500 17px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .lbl { font: 700 20px "PingFang TC", "Noto Sans TC", sans-serif; fill: #085356; }
+      .warn { font: 700 17px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .body { font: 500 17px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .cable { fill: none; stroke: #0B6B6F; stroke-width: 3.5; stroke-dasharray: 10 8; animation: flow 6s linear infinite; }
+      .cable-w { fill: none; stroke: #A3246B; stroke-width: 3; stroke-dasharray: 8 7; animation: flow 5s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .cable, .cable-w { animation: none !important; stroke-dashoffset: 0 !important; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="640"/>
+  <text class="title" x="48" y="54">風險傳導纜繩：海上執法常態化如何影響企業</text>
+  <text class="sub" x="48" y="84">從事件發生到實質營運衝擊，中間有四條可提前設閾值的傳導路徑</text>
+
+  <!-- Root node -->
+  <rect class="root" x="48" y="232" width="236" height="176" rx="14"/>
+  <text class="root-t" x="72" y="284">東部海域</text>
+  <text class="root-t" x="72" y="318">執法常態化</text>
+  <text class="root-s" x="72" y="356">輪替巡邏・廣播</text>
+  <text class="root-s" x="72" y="382">科考與民兵協同</text>
+
+  <!-- Cables -->
+  <path class="cable" d="M 284 268 C 350 268 350 162 416 162"/>
+  <path class="cable" d="M 284 300 C 350 300 350 272 416 272"/>
+  <path class="cable-w" d="M 284 334 C 350 334 350 382 416 382"/>
+  <path class="cable-w" d="M 284 366 C 350 366 350 492 416 492"/>
+
+  <!-- 4 Cards -->
+  <rect class="card" x="416" y="118" width="440" height="88" rx="10"/>
+  <text class="lbl" x="440" y="152">① 航運與改道</text>
+  <text class="body" x="440" y="186">東岸航道與巴士海峽船期延誤、繞航油耗</text>
+
+  <rect class="card" x="416" y="228" width="440" height="88" rx="10"/>
+  <text class="lbl" x="440" y="262">② 保險費率與條款</text>
+  <text class="body" x="440" y="296">戰爭險／罷工險加費、除外條款與理賠認定</text>
+
+  <rect class="card" x="416" y="338" width="440" height="88" rx="10"/>
+  <text class="lbl" x="440" y="372">③ 能源與港口韌性</text>
+  <text class="body" x="440" y="406">LNG 與燃煤安全存量、東部及北部港口備援</text>
+
+  <rect class="card" x="416" y="448" width="440" height="88" rx="10"/>
+  <text class="lbl" x="440" y="482">④ 供應鏈與法遵</text>
+  <text class="body" x="440" y="516">船長廣播應答紀錄、客戶交期與契約不可抗力</text>
+
+  <!-- Right threshold column -->
+  <line class="cable-w" x1="856" y1="162" x2="904" y2="162"/>
+  <line class="cable-w" x1="856" y1="272" x2="904" y2="272"/>
+  <line class="cable-w" x1="856" y1="382" x2="904" y2="382"/>
+  <line class="cable-w" x1="856" y1="492" x2="904" y2="492"/>
+
+  <rect class="trig" x="904" y="118" width="248" height="418" rx="12"/>
+  <text class="warn" x="928" y="160">▲ 決策觸發門檻</text>
+  <text class="body" x="928" y="206">不是看「今天幾艘船」，</text>
+  <text class="body" x="928" y="236">而是盯四個訊號：</text>
+  <text class="body" x="928" y="286">• 首次外籍商船遭登檢</text>
+  <text class="body" x="928" y="328">• 主要航商宣布繞道</text>
+  <text class="body" x="928" y="370">• 再保圈調整附加費</text>
+  <text class="body" x="928" y="412">• 官方發布航行警告</text>
+  <text class="warn" x="928" y="470">任一成立 → 升級 BCP</text>
+  <text class="sub" x="928" y="502">（營運持續計畫）</text>
+
+  <text class="sub" x="48" y="598">用途：協助企業將新聞標題轉化為可稽核、可量化、不隨單日船艦新聞波動的風險監測指標。</text>
+</svg>

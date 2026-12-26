@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960" role="img" aria-labelledby="t3m d3m">
+  <title id="t3m">台灣東部海域法理剖面：領海、鄰接區、專屬經濟區與公海</title>
+  <desc id="d3m">手機直版：縱向分層顯示領海 12 浬、鄰接區 24 浬、專屬經濟區 200 浬與公海的權利差異。</desc>
+  <defs>
+    <style>
+      .bg { fill: #EEF4F1; }
+      .z1 { fill: #D5E8E5; stroke: #0B6B6F; stroke-width: 1.5; }
+      .z2 { fill: #DCEBE8; stroke: #0B6B6F; stroke-width: 1.5; }
+      .z3 { fill: #E4F0EE; stroke: #0B6B6F; stroke-width: 1.5; }
+      .z4 { fill: #ECF4F2; stroke: #0B6B6F; stroke-width: 1.5; }
+      .dispute { fill: #F5EAEF; stroke: #A3246B; stroke-width: 2; }
+      .title { font: 700 30px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .sub { font: 500 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #40595C; }
+      .dist { font: 700 27px "PingFang TC", "Noto Sans TC", sans-serif; fill: #085356; }
+      .body { font: 500 25px "PingFang TC", "Noto Sans TC", sans-serif; fill: #102326; }
+      .warn { font: 700 26px "PingFang TC", "Noto Sans TC", sans-serif; fill: #A3246B; }
+      .current { fill: none; stroke: #0B6B6F; stroke-width: 3; stroke-dasharray: 12 10; opacity: 0.6; animation: flow 8s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 120; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .current { animation: none !important; stroke-dashoffset: 0 !important; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="720" height="960"/>
+  <text class="title" x="36" y="54">東部海域法理剖面</text>
+  <text class="sub" x="36" y="92">UNCLOS 權限界線（台灣非締約方）</text>
+
+  <rect class="z1" x="36" y="124" width="648" height="128" rx="12"/>
+  <text class="dist" x="62" y="168">領海（0–12 浬）</text>
+  <text class="body" x="62" y="212">沿岸國主權；外艦享無害通過權</text>
+  <path class="current" d="M 62 234 L 656 234"/>
+
+  <rect class="z2" x="36" y="274" width="648" height="128" rx="12"/>
+  <text class="dist" x="62" y="318">鄰接區（12–24 浬）</text>
+  <text class="body" x="62" y="362">海關、財政、移民與衛生管制權</text>
+  <path class="current" d="M 62 384 L 656 384"/>
+
+  <rect class="z3" x="36" y="424" width="648" height="148" rx="12"/>
+  <text class="dist" x="62" y="468">專屬經濟區 EEZ（24–200 浬）</text>
+  <text class="body" x="62" y="512">資源與環保權利；保留航行自由</text>
+  <path class="current" d="M 62 544 L 656 544"/>
+
+  <rect class="z4" x="36" y="594" width="648" height="128" rx="12"/>
+  <text class="dist" x="62" y="638">公海（&gt; 200 浬）</text>
+  <text class="body" x="62" y="682">自由航行；船旗國專屬管轄為主</text>
+  <path class="current" d="M 62 704 L 656 704"/>
+
+  <rect class="dispute" x="36" y="750" width="648" height="144" rx="12"/>
+  <text class="warn" x="62" y="794">▲ 核心爭議區</text>
+  <text class="body" x="62" y="838">EEZ 僅限法定例外可登臨外籍商船</text>
+  <text class="sub" x="62" y="876">（UNCLOS 第 56／58／87／110 條）</text>
+
+  <text class="sub" x="36" y="936">勿將海上廣播宣稱視為法定停船命令</text>
+</svg>
