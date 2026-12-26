@@ -8,12 +8,12 @@
 
 ## 檔案清單
 
-- `index.html`：主導讀網頁（`blueprint` 主題、7 組雙版動態 SVG、75 枚證據等級標籤、互動 `#claim-explorer`）
+- `index.html`：主導讀網頁（`blueprint` 主題、8 組雙版動態 SVG、關鍵船舶 MMSI 對照、國防部 12/24–26 圖卡目視判讀與互動 `#claim-explorer`）
 - `translation-zh.html`：華視短片逐字稿、《經濟學人》畫面可見段落中譯與關鍵聲明／UNCLOS 摘要
 - `anaconda-strategy-taiwan-2026.md`：主導讀 Markdown 原稿
 - `translation-zh.md`：譯文頁 Markdown 原稿
 - `share_post.md`：5 則純文字 LINE 分享文
-- `images/`：`hero-16x9.jpg`（無文字 16:9 社論封面）、`og-hero.jpg`（`1200×630`）及 7 組雙版動態 SVG（14 檔）
+- `images/`：`hero-16x9.jpg`（無文字 16:9 社論封面）、`og-hero.jpg`（`1200×630`）及 8 組雙版動態 SVG（16 檔）
 - `research/`：查證紀錄（`codex_audit.md`）、透鏡備忘（`lens_memo.md`）、QA 報告（`qa_report.md`）、設定與樣式腳本（`guide.config.json`、`extra.css`、`extra.js`）、封存雜湊（`acceptance.sha256`）
 
 ## AI 模型分工
